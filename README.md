@@ -12,11 +12,11 @@ A complete classic banana cake recipe built on one pound (454 g) each of flour, 
 node main.ts
 ```
 
-This writes the 944-character recipe to `/output/entry.txt`.
+This writes the 989-character recipe to `/output/entry.txt`.
 
 ## The entry
 
-One pound (454 g) of each of the five — plain flour, butter, sugar, eggs (8 large), very ripe bananas (4, skins black) — creamed, folded and baked at 175C/350F for 60–70 minutes in a 9x5in loaf tin, with a brown-butter pecan variation, a choc-espresso variation, and three fail-proof tips covering a moist crumb, an even rise and banana flavour that comes through.
+One pound (454 g) of each of the five — plain flour, butter, sugar, eggs (9 large), very ripe bananas (4, skins black) — creamed, folded and baked at 175C/350F for 60–70 minutes in a 9x5in loaf tin on the middle shelf, with a brown-butter pecan variation, a choc-espresso variation, and three fail-proof tips covering a moist crumb, an even rise and banana flavour that comes through. Eaten warm: a fine, damp crumb, the smell of brown sugar and overripe banana, and a flavour dark and sweet as the black peel promised, under a crisp caramelised crust.
 
 ---
 
